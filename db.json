@@ -1,0 +1,116 @@
+{
+  "snacks": [
+    {
+      "id": "45ce",
+      "name": "Maggie",
+      "price": 60,
+      "ordersCount": 26
+    },
+    {
+      "id": "6b66",
+      "name": "Burger",
+      "price": 50,
+      "ordersCount": 13
+    },
+    {
+      "id": "c652",
+      "name": "Samosa",
+      "price": 10,
+      "ordersCount": 40
+    },
+    {
+      "id": "5325",
+      "name": "Veg Puff",
+      "price": 30,
+      "ordersCount": 15
+    },
+    {
+      "id": "c6ea",
+      "name": "Paneer Puff",
+      "price": 35,
+      "ordersCount": 10
+    },
+    {
+      "id": "f664",
+      "name": "Bread Pakora",
+      "price": 15,
+      "ordersCount": 20
+    },
+    {
+      "id": "c69a",
+      "name": "Veg Sandwich",
+      "price": 40,
+      "ordersCount": 13
+    },
+    {
+      "id": "2871",
+      "name": "Grilled Sandwich",
+      "price": 50,
+      "ordersCount": 15
+    }
+  ],
+  "students": [
+    {
+      "id": "0ce4",
+      "name": "Saurabh",
+      "referralCode": "STU-MTQOV",
+      "totalSpent": 60
+    },
+    {
+      "id": "757c",
+      "name": "Rahul",
+      "referralCode": "STU-85K5K",
+      "totalSpent": 60
+    },
+    {
+      "id": "75bc",
+      "name": "Gourav",
+      "referralCode": "STU-2PAHB",
+      "totalSpent": 60
+    },
+    {
+      "id": "7b70",
+      "name": "Pramod",
+      "referralCode": "STU-4AGQX",
+      "totalSpent": 200
+    }
+  ],
+  "orders": [
+    {
+      "id": "2539",
+      "snackId": "1",
+      "snackName": "Burger",
+      "price": 50,
+      "studentId": "7b70",
+      "quantity": 4,
+      "totalAmount": 200
+    },
+    {
+      "id": "b30a",
+      "snackId": "45ce",
+      "snackName": "Maggie",
+      "price": 60,
+      "studentId": "0ce4",
+      "quantity": 1,
+      "totalAmount": 60
+    },
+    {
+      "id": "3b1b",
+      "snackId": "45ce",
+      "snackName": "Maggie",
+      "price": 60,
+      "studentId": "757c",
+      "quantity": 1,
+      "totalAmount": 60
+    },
+    {
+      "id": "1893",
+      "snackId": "45ce",
+      "snackName": "Maggie",
+      "price": 60,
+      "studentId": "75bc",
+      "quantity": 1,
+      "totalAmount": 60
+    }
+  ]
+}
